@@ -35,7 +35,7 @@ app.add_handler(
 def run_bot():
     loop = asyncio.new_event_loop()
     asyncio.set_event_loop(loop)
-   app.run_polling(stop_signals=None)
+    app.run_polling(stop_signals=None)
 
 threading.Thread(target=run_bot).start()
 
