@@ -16,7 +16,7 @@ async def admin_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             if update.message.text:
                 await context.bot.send_message(
                     chat_id=user_id,
-                    text=f"📩 APEX Study Support\n\n{update.message.text}"
+                    text=f"Sandy.\n\n{update.message.text}"
                 )
 
             elif update.message.photo:
