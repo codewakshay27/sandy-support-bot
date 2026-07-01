@@ -83,5 +83,5 @@ async def private_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
             json.dump(users, f, indent=4)
 
         await update.message.reply_text(
-            "✅ Aapka message APEX Study Support team ko bhej diya gaya hai.\nHum jald reply karenge.OR \nPlease join the group. Sometimes the bot doesn't reply.\n 🔗 https://t.me/+etz7unqJjPRhYTBl"
+            "✅ Aapka message APEX Study Support team ko bhej diya gaya hai.\nHum jald reply karenge.OR \nPlease join the group. Sometimes the bot doesn't reply.\n 🔗 https://t.me/+7UU-Yb_K7E03YjJl"
         )
